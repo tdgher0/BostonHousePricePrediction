@@ -1,0 +1,15 @@
+# Python files and directories
+__pycache__/
+*.pyc
+*.o
+.ipynb_checkpoints/
+.DS_Store
+
+# Virtual Environment/Anaconda Environment
+venv/
+.env
+
+# Generated output files (images you saved)
+model_comparison.png
+best_model_analysis.png
+feature_importance.png 
